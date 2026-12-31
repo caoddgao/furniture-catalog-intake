@@ -2,7 +2,7 @@
 
 **[Open the interactive demo →](https://caoddgao.github.io/furniture-catalog-intake/)** · No download, installation or sign-in required.
 
-**A forward-deployed engineering case study** | Supplier files → review queue → WooCommerce draft simulation
+**Furniture Catalog Automation — FDE Case Demo** | Supplier files → review queue → WooCommerce draft simulation
 
 A chair arrives twice with different retail prices. One record has no height. Should either listing go live? Joinery shows the evidence, blocks both records and lets an operator resolve the discrepancy before a draft can leave the queue.
 
@@ -51,4 +51,4 @@ Tests cover fixture consistency, parsing, malformed inputs, validation, review h
 | demo.js / samples | Offline fixtures and equivalent source files |
 | server.js | Optional loopback-only static server and Ollama adapter |
 
-**Scope.** One session, up to 500 records, EUR, simple products and three example markets. Paste comma-separated rows with the sample header, quoted commas allowed, one physical line per product. Use whole millimetres in CSV and centimetres in the editor. Save changes before exporting. All review and store state lives in browser memory. See [the case study](CASE.md) for what would have to change before a pilot.
+**Scope.** One session, up to 500 records, EUR, simple products and three example markets. Paste comma-separated rows with the sample header, quoted commas allowed, one physical line per product. Use whole millimetres in CSV and centimetres in the editor. Save changes before exporting. All review and store state lives in browser memory. See [the design notes](CASE.md) for what would have to change before a pilot.
