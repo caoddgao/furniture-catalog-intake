@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Joinery · Product intake</title>
+  <link rel="stylesheet" href="style.css" />
+  <header>
+    <div>
+      <b><span>◩</span> Joinery</b> <small>CATALOG OPERATIONS</small>
+    </div>
+    <div>Sandbox &nbsp; / &nbsp; NL · BE · DE</div>
+  </header>
+  <main>
+    <section class="bar">
+      <div>
+        <small>PRODUCT INTAKE &nbsp; / &nbsp; BATCH 01</small>
+        <h1>Review workspace</h1>
+      </div>
+      <div class="actions">
+        <button id="reset">Reset demo</button
+        ><button id="add">+ Import data</button
+        ><button class="primary" id="sync">Sync drafts →</button>
+      </div>
+    </section>
+    <div id="metrics"></div>
+    <div id="message" role="status"></div>
+    <div class="grid">
+      <section class="panel">
+        <div class="bar pad">
+          <h2>Products</h2>
+          <select aria-label="Filter products" id="filter">
+            <option>All products</option>
+            <option>Blocked</option>
+            <option>Ready</option>
+            <option>Approved</option>
+          </select>
+        </div>
+        <div class="scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Product / SKU</th>
+                <th>Market</th>
+                <th>Retail</th>
+                <th>Review</th>
+              </tr>
+            </thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+        <div class="bar pad">
+          <button id="audit">Export review JSON ↓</button
+          ><button id="view">View mock store</button>
+        </div>
+      </section>
+      <section class="panel pad" id="detail"></section>
+    </div>
+    <footer>
+      Independent furniture demo · Synthetic examples · Mock WooCommerce only ·
+      Session data clears on reload
+    </footer>
+  </main>
+  <dialog id="modal">
+    <div class="bar">
+      <h2 id="title"></h2>
+      <button id="close" aria-label="Close">×</button>
+    </div>
+    <div id="body"></div>
+  </dialog>
+  <script src="engine.js"></script>
+  <script src="demo.js"></script>
+  <script src="app.js"></script>
+</html>
