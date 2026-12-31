@@ -1,5 +1,7 @@
 # Joinery · Furniture catalog intake
 
+**[Open the interactive demo →](https://caoddgao.github.io/furniture-catalog-intake/)** · No download, installation or sign-in required.
+
 **A forward-deployed engineering case study** | Supplier files → review queue → WooCommerce draft simulation
 
 A chair arrives twice with different retail prices. One record has no height. Should either listing go live? Joinery shows the evidence, blocks both records and lets an operator resolve the discrepancy before a draft can leave the queue.
@@ -10,7 +12,7 @@ Independent portfolio prototype with synthetic data. No client engagement, inter
 
 ## Try it in two minutes
 
-Extract the ZIP and open **index.html** in a modern browser. No installation, account, API key or network required. Reloading clears all changes.
+[Launch Joinery in your browser](https://caoddgao.github.io/furniture-catalog-intake/) or extract the ZIP and open **index.html** offline. The hosted demo uses a simulated note extraction and a mock store. Changes stay in your browser and clear on reload. Real model extraction is available locally.
 
 1. **Inspect the exception.** Six rows load. Four are ready and two are blocked. The selected DE chair lacks a height and costs €149. The NL record for the same SKU says €159. Open the source and compare both rows. Try **Approve item** to see the gate.
 2. **Resolve it.** For this exercise, assume a synthetic supplier correction confirms 810 mm height and €159 in both markets. On the DE row enter **81** for height and **159** for retail. Enter “Demo correction sheet A” as the reason and approve. The NL row becomes ready but still needs its own review.

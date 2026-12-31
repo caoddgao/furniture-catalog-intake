@@ -177,6 +177,7 @@ $("add").onclick = () => {
     raw = $("raw"),
     run = $("run"),
     feedback = $("feedback");
+  if (location.protocol === "https:") mode.remove(2);
   mode.onchange = () => {
     raw.value = mode.selectedIndex ? demo.note : demo.csv;
     raw.readOnly = mode.selectedIndex === 1;
